@@ -1,0 +1,17 @@
+{
+    "name": "TaskFlow",
+    "short_name": "TaskFlow",
+    "description": "Daily To-Do List for CS Students",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#F8F9FA",
+    "theme_color": "#4F46E5",
+    "icons": [
+      {
+        "src": "https://cdn-icons-png.flaticon.com/512/906/906334.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ]
+  }
